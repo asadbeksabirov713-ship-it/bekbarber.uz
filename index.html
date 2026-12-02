@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>BEK BARBER | Usta Asadbek</title>
+<style>
+:root{--bg:#080808;--panel:#141414;--gold:#d9ad55;--red:#d71920;--muted:#aaa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f3eb;font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#080808eF;border-bottom:1px solid #3a2a13;backdrop-filter:blur(12px);display:flex;justify-content:space-between;align-items:center;padding:14px max(5%,calc((100% - 1120px)/2))}
+.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:20px}.brand span{color:var(--red)}nav a{color:#eee;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{max-width:1120px;margin:auto;padding:55px 5% 45px;display:grid;grid-template-columns: minmax(230px, .85fr) 1.15fr;gap:48px;align-items:center}
+.portrait{height:480px;border-radius:18px;overflow:hidden;border:1px solid #7c5b2a;box-shadow:0 0 45px #b20e1722;position:relative}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 28%;filter:contrast(1.04)}
+.portrait:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#080808cc)}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,76px);line-height:.95;margin:16px 0 12px;letter-spacing:-2px}h1 span{color:var(--red)}
+.script{font-size:23px;color:var(--gold);font-style:italic;margin:0 0 18px}
+.lead{color:#c5c0b7;line-height:1.7;max-width:520px}
+.pill{display:inline-block;border:1px solid #87652e;border-radius:30px;padding:10px 15px;color:#e6c47e;margin:12px 0 22px;font-size:13px}
+.btn{display:inline-block;background:linear-gradient(110deg,#a80e16,#ed2929);color:white;border:1px solid #ff6262;border-radius:9px;padding:15px 23px;text-decoration:none;font-weight:bold;box-shadow:0 7px 25px #d7192033}
+section{max-width:1120px;margin:auto;padding:45px 5%}
+.section-title{text-align:center;font-size:30px;margin:0 0 28px}.section-title span{color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:linear-gradient(145deg,#1a1a1a,#101010);border:1px solid #3c3020;border-radius:14px;padding:22px}
+.card .ico{font-size:27px}.card h3{margin:12px 0 8px}.price{color:var(--gold);font-size:22px;font-weight:800}.muted{color:var(--muted);font-size:14px;line-height:1.5}
+.booking{background:linear-gradient(145deg,#171717,#0d0d0d);border:1px solid #674c25;border-radius:18px;padding:26px;max-width:760px;margin:auto}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;color:#d8c9aa;font-size:13px;margin-bottom:7px}input,select,textarea{width:100%;background:#090909;color:white;border:1px solid #4b402e;border-radius:8px;padding:14px;font-size:15px}
+.full{grid-column:1/-1}button{cursor:pointer;border:0;width:100%;padding:16px;border-radius:9px;background:linear-gradient(100deg,#b80f18,#ed2727);color:white;font-weight:bold;font-size:16px}
+#result{display:none;margin-top:16px;padding:14px;border:1px solid #b48a43;border-radius:9px;color:#f2d28d;line-height:1.5}
+footer{text-align:center;padding:30px 15px;border-top:1px solid #332719;color:#999;font-size:13px}
+@media(max-width:700px){nav{display:none}.hero{grid-template-columns:1fr;gap:25px;padding-top:30px}.portrait{height:390px;max-width:420px;margin:auto;width:100%}.hero-copy{text-align:center}.lead{margin-left:auto;margin-right:auto}form{grid-template-columns:1fr}.full{grid-column:auto}section{padding-top:35px;padding-bottom:35px}}
+</style>
+</head>
+<body>
+<header><div class="brand">BEK <span>BARBER</span> ✂</div><nav><a href="#xizmatlar">Xizmatlar</a><a href="#usta">Usta</a><a href="#navbat">Navbat</a></nav></header>
+<main>
+<div class="hero" id="usta">
+  <div class="portrait"><img src="asadbek.jpg" alt="Usta Asadbek"></div>
+  <div class="hero-copy">
+    <div class="eyebrow">PREMIUM BARBER SERVICE</div>
+    <h1>BEK <span>BARBER</span></h1>
+    <p class="script">Usta Asadbek</p>
+    <p class="lead">Xush kelibsiz! O‘zingizga mos uslubni tanlang. Sizni ozoda muhit, e’tiborli xizmat va zamonaviy soch turmaklari kutmoqda.</p>
+    <div class="pill">● Ish vaqti: 09:00 — 22:00</div><br>
+    <a class="btn" href="#navbat">NAVBATGA YOZILISH →</a>
+  </div>
+</div>
+<section id="xizmatlar">
+  <h2 class="section-title">BIZNING <span>XIZMATLAR</span></h2>
+  <div class="cards">
+    <div class="card"><div class="ico">✂️</div><h3>Soch olish</h3><div class="price">50 000 so‘m</div><p class="muted">Sizga mos, ozoda va zamonaviy soch turmagi.</p></div>
+    <div class="card"><div class="ico">🪒</div><h3>Soqol parvarishi</h3><div class="price">Narx kelishiladi</div><p class="muted">Soqol shaklini tartibga keltirish.</p></div>
+    <div class="card"><div class="ico">💈</div><h3>Individual uslub</h3><div class="price">Narx kelishiladi</div><p class="muted">Siz xohlagan ko‘rinish bo‘yicha maslahat.</p></div>
+  </div>
+</section>
+<section id="navbat">
+  <h2 class="section-title">ONLAYN <span>NAVBAT</span></h2>
+  <div class="booking">
+    <p class="muted">Ma’lumotlaringizni kiriting. So‘rovingiz shu sahifada ko‘rsatiladi.</p>
+    <form id="bookingForm">
+      <div><label for="name">Ismingiz</label><input id="name" required placeholder="Ismingiz"></div>
+      <div><label for="phone">Telefon raqamingiz</label><input id="phone" type="tel" required placeholder="+998 __ ___ __ __"></div>
+      <div><label for="date">Sana</label><input id="date" type="date" required></div>
+      <div><label for="time">Vaqt</label><select id="time" required><option value="">Vaqtni tanlang</option></select></div>
+      <div class="full"><label for="service">Xizmat</label><select id="service"><option>Soch olish — 50 000 so‘m</option><option>Soqol parvarishi — narx kelishiladi</option><option>Individual uslub — narx kelishiladi</option></select></div>
+      <div class="full"><button type="submit">NAVBAT SO‘ROVINI YUBORISH</button></div>
+    </form>
+    <div id="result" role="status"></div>
+  </div>
+</section>
+</main>
+<footer>© BEK BARBER · Usta Asadbek · 09:00–22:00</footer>
+<script>
+const time=document.getElementById('time');
+for(let h=9;h<22;h++){for(const m of [0,30]){const t=String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');const o=document.createElement('option');o.value=t;o.textContent=t;time.appendChild(o)}}
+const date=document.getElementById('date');const today=new Date();date.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const d=new Date(date.value+'T00:00:00').toLocaleDateString('uz-UZ');const msg=`Rahmat, ${document.getElementById('name').value}! So‘rovingiz: ${d}, ${time.value}. Xizmat: ${document.getElementById('service').value}. Telefon: ${document.getElementById('phone').value}. Bu hozircha saytdagi so‘rov tasdig‘i; usta bilan alohida tasdiqlash kerak.`;const r=document.getElementById('result');r.textContent=msg;r.style.display='block';});
+</script>
+</body></html>
